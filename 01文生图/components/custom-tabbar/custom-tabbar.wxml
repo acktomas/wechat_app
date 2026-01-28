@@ -1,0 +1,16 @@
+<view class="custom-tabbar">
+  <view class="tabbar-item {{activeTab === 'home' ? 'active' : ''}}" bindtap="switchTab" data-tab="home">
+    <view class="icon-container">
+      <image class="tabbar-icon {{activeTab === 'home' ? 'icon-active' : 'icon-inactive'}}" src="/icons/home-yes.png" mode="aspectFit"></image>
+      <view class="icon-shadow"></view>
+    </view>
+    <text class="tabbar-text {{activeTab === 'home' ? 'text-active' : 'text-inactive'}}">home</text>
+  </view>
+  <view class="tabbar-item {{activeTab === 'me' ? 'active' : ''}}" bindtap="switchTab" data-tab="me">
+    <view class="icon-container">
+      <image class="tabbar-icon {{activeTab === 'me' ? 'icon-active' : 'icon-inactive'}}" src="/icons/me-yes.png" mode="aspectFit"></image>
+      <view class="icon-shadow"></view>
+    </view>
+    <text class="tabbar-text {{activeTab === 'me' ? 'text-active' : 'text-inactive'}}">我</text>
+  </view>
+</view>

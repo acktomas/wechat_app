@@ -1,0 +1,5 @@
+小程序测试号
+
+开发者ID	
+AppID(小程序ID)：wx99ec0b64bc4b9585	
+AppSecret(小程序密钥)：6ae1adf97fa790adcce493029c070b2d

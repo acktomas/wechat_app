@@ -1,0 +1,48 @@
+<!--pages/home/home.wxml-->
+<view class="home-container">
+  <view class="content-wrapper">
+    <view class="title-section">
+      <text class="page-title">AI文生图</text>
+      <text class="page-subtitle">输入文字描述，生成精美图片</text>
+    </view>
+    
+    <view class="input-section">
+      <textarea 
+        class="prompt-input" 
+        placeholder="请输入图片描述，例如：一只可爱的猫咪在花园里玩耍" 
+        value="{{prompt}}"
+        bindinput="onPromptInput"
+        maxlength="500"
+        auto-height
+      ></textarea>
+      <view class="char-count">{{prompt.length}}/500</view>
+    </view>
+    
+    <button 
+      class="generate-btn {{isGenerating ? 'generating' : ''}}" 
+      bindtap="generateImage"
+      disabled="{{isGenerating}}"
+    >
+      <text wx:if="{{!isGenerating}}">生成图片</text>
+      <text wx:else>生成中...</text>
+    </button>
+    
+    <view class="result-section" wx:if="{{imageUrl || errorMessage}}">
+      <view class="result-header">
+        <text class="result-title">生成结果</text>
+      </view>
+      
+      <view class="image-container" wx:if="{{imageUrl}}">
+        <image class="generated-image" src="{{imageUrl}}" mode="aspectFit" bindtap="previewImage"></image>
+        <view class="image-actions">
+          <button class="action-btn" bindtap="saveImage">保存图片</button>
+        </view>
+      </view>
+      
+      <view class="error-message" wx:if="{{errorMessage}}">
+        <text>{{errorMessage}}</text>
+      </view>
+    </view>
+  </view>
+</view>
+<custom-tabbar activeTab="{{activeTab}}"></custom-tabbar>
