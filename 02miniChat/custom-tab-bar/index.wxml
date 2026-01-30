@@ -1,0 +1,24 @@
+<!--custom-tab-bar/index.wxml-->
+<view class="tab-bar">
+  <view class="tab-item" bindtap="switchTab" data-index="0" data-path="/pages/index/index">
+    <image src="{{active === 0 ? selectedIconPaths[0] : iconPaths[0]}}" class="tab-icon" mode="aspectFit"></image>
+    <text class="tab-text {{active === 0 ? 'active' : ''}}">首页</text>
+  </view>
+  <view class="tab-item" bindtap="switchTab" data-index="1" data-path="/pages/activity/activity">
+    <image src="{{active === 1 ? selectedIconPaths[1] : iconPaths[1]}}" class="tab-icon" mode="aspectFit"></image>
+    <text class="tab-text {{active === 1 ? 'active' : ''}}">活动</text>
+  </view>
+  <view class="tab-center" bindtap="switchTab" data-index="2" data-path="/pages/exercises/exercises">
+    <image src="/assets/CodeBubbyAssets/1_41/13.svg" class="tab-center-icon" mode="aspectFit"></image>
+  </view>
+  <view class="tab-item" bindtap="switchTab" data-index="2" data-path="/pages/exercises/exercises">
+    <image src="{{active === 2 ? selectedIconPaths[2] : iconPaths[2]}}" class="tab-icon" mode="aspectFit"></image>
+    <text class="tab-text {{active === 2 ? 'active' : ''}}">运动</text>
+  </view>
+  <view class="tab-item" bindtap="switchTab" data-index="3" data-path="/pages/profile/profile">
+    <image src="{{active === 3 ? selectedIconPaths[3] : iconPaths[3]}}" class="tab-icon" mode="aspectFit"></image>
+    <text class="tab-text {{active === 3 ? 'active' : ''}}">个人</text>
+  </view>
+</view>
+
+

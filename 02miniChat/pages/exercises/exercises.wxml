@@ -1,0 +1,120 @@
+<!--pages/exercises/exercises.wxml-->
+<view class="container">
+  <!-- 顶部状态栏占位 -->
+  <view class="status-bar"></view>
+  
+  <!-- 页面内容 -->
+  <view class="page-content">
+    <!-- 标题栏 -->
+    <view class="header">
+      <image class="menu-icon" src="../../assets/CodeBubbyAssets/1_41/33.svg"></image>
+      <text class="header-title">运动</text>
+      <view class="placeholder"></view>
+    </view>
+
+    <!-- 时间筛选器 -->
+    <view class="time-filter">
+      <text class="filter-item">每日</text>
+      <view class="filter-item active">
+        <text class="filter-text">每周</text>
+      </view>
+      <text class="filter-item">每月</text>
+      <text class="filter-item">全部</text>
+    </view>
+
+    <!-- 环形进度图 -->
+    <view class="progress-chart">
+      <view class="chart-container">
+        <view class="ring-outer">
+          <view class="ring-middle">
+            <view class="ring-inner"></view>
+          </view>
+        </view>
+      </view>
+    </view>
+
+    <!-- 进度条 -->
+    <view class="progress-line">
+      <view class="progress-line-bg"></view>
+      <view class="progress-line-fill" style="width: 44%; left: 26%"></view>
+    </view>
+
+    <!-- 统计数据 -->
+    <view class="stats-container">
+      <view class="stat-item">
+        <view class="stat-icon">
+          <image src="../../assets/CodeBubbyAssets/1_41/34.svg" class="stat-img"></image>
+          <text class="stat-label">积分</text>
+        </view>
+        <view class="stat-value">
+          <text class="stat-num">5,615</text>
+          <text class="stat-target">/7,699</text>
+        </view>
+      </view>
+      <view class="stat-item">
+        <view class="stat-icon">
+          <image src="../../assets/CodeBubbyAssets/1_41/35.svg" class="stat-img"></image>
+          <text class="stat-label">步数</text>
+        </view>
+        <view class="stat-value">
+          <text class="stat-num">5,615</text>
+          <text class="stat-target">/7,699</text>
+        </view>
+      </view>
+      <view class="stat-item">
+        <view class="stat-icon">
+          <image src="../../assets/CodeBubbyAssets/1_41/36.svg" class="stat-img"></image>
+          <text class="stat-label">卡路里</text>
+        </view>
+        <view class="stat-value">
+          <text class="stat-num">5,615</text>
+          <text class="stat-target">/7,699</text>
+        </view>
+      </view>
+    </view>
+
+    <!-- 今日卡路里卡片 -->
+    <view class="calorie-card">
+      <view class="calorie-info">
+        <image src="../../assets/CodeBubbyAssets/1_41/37.svg" class="calorie-icon"></image>
+        <view class="calorie-detail">
+          <text class="calorie-value">1,298</text>
+          <text class="calorie-label">卡路里</text>
+        </view>
+        <image src="../../assets/CodeBubbyAssets/1_41/48.png" class="calorie-img"></image>
+      </view>
+      <view class="calorie-percent">
+        <image src="../../assets/CodeBubbyAssets/1_41/38.svg" class="percent-icon"></image>
+        <text class="percent-text">23%</text>
+      </view>
+    </view>
+
+    <!-- 本周对比 -->
+    <view class="week-compare">
+      <view class="week-item this-week">
+        <text class="week-label">本周</text>
+        <view class="week-value">
+          <image src="../../assets/CodeBubbyAssets/1_41/39.svg" class="week-icon"></image>
+          <text class="week-num">1,298</text>
+        </view>
+      </view>
+      <view class="week-item last-week">
+        <text class="week-label">上周</text>
+        <view class="week-value">
+          <text class="week-num">1,298</text>
+          <image src="../../assets/CodeBubbyAssets/1_41/40.svg" class="week-icon"></image>
+        </view>
+      </view>
+    </view>
+
+    <!-- 柱状图 -->
+    <view class="bar-chart">
+      <view class="bar-item" style="height: 216rpx;"></view>
+      <view class="bar-item" style="height: 280rpx;"></view>
+      <view class="bar-item" style="height: 292rpx;"></view>
+      <view class="bar-item" style="height: 180rpx;"></view>
+      <view class="bar-item" style="height: 220rpx;"></view>
+      <view class="bar-item" style="height: 180rpx;"></view>
+    </view>
+  </view>
+</view>

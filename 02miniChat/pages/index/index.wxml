@@ -1,0 +1,98 @@
+<!--pages/index/index.wxml-->
+<view class="container">
+  <!-- 顶部状态栏占位 -->
+  <view class="status-bar"></view>
+  
+  <!-- 页面内容 -->
+  <view class="page-content">
+    <!-- 标题栏 -->
+    <view class="header">
+      <image class="menu-icon" src="../../assets/CodeBubbyAssets/1_41/4.svg"></image>
+      <text class="header-title">今日运动</text>
+      <view class="placeholder"></view>
+    </view>
+
+    <!-- 日期选择器 -->
+    <view class="date-selector">
+      <text class="date-item" bindtap="handleDateSelect" data-index="0">20</text>
+      <text class="date-item" bindtap="handleDateSelect" data-index="1">21</text>
+      <text class="date-item" bindtap="handleDateSelect" data-index="2">22</text>
+      <view class="date-item active">
+        <text class="date-text">周六,12月23日</text>
+      </view>
+      <text class="date-item" bindtap="handleDateSelect" data-index="4">24</text>
+      <text class="date-item" bindtap="handleDateSelect" data-index="5">25</text>
+      <text class="date-item" bindtap="handleDateSelect" data-index="6">26</text>
+    </view>
+
+    <!-- 环形进度图 -->
+    <view class="progress-ring">
+      <view class="ring-container">
+        <view class="progress-percent">{{todayStats.completionRate}}%</view>
+        <text class="progress-label">运动完成</text>
+      </view>
+    </view>
+
+    <!-- 统计数据 -->
+    <view class="stats-container">
+      <view class="stat-item">
+        <view class="stat-icon">
+          <image src="../../assets/CodeBubbyAssets/1_41/5.svg" class="stat-img"></image>
+          <text class="stat-label">积分</text>
+        </view>
+        <view class="stat-value">
+          <text class="stat-num">{{todayStats.points}}</text>
+          <text class="stat-target">/{{todayStats.targetPoints}}</text>
+        </view>
+      </view>
+      <view class="stat-item">
+        <view class="stat-icon">
+          <image src="../../assets/CodeBubbyAssets/1_41/6.svg" class="stat-img"></image>
+          <text class="stat-label">步数</text>
+        </view>
+        <view class="stat-value">
+          <text class="stat-num">{{todayStats.steps}}</text>
+          <text class="stat-target">/{{todayStats.targetSteps}}</text>
+        </view>
+      </view>
+      <view class="stat-item">
+        <view class="stat-icon">
+          <image src="../../assets/CodeBubbyAssets/1_41/7.svg" class="stat-img"></image>
+          <text class="stat-label">卡路里</text>
+        </view>
+        <view class="stat-value">
+          <text class="stat-num">{{todayStats.calories}}</text>
+          <text class="stat-target">/{{todayStats.targetCalories}}</text>
+        </view>
+      </view>
+    </view>
+  </view>
+
+  <!-- 底部内容 -->
+  <view class="bottom-section">
+    <view class="exercise-card">
+      <view class="exercise-header">运动项目</view>
+      <view class="exercise-content">
+        <view class="exercise-info">
+          <view class="exercise-detail">
+            <image src="../../assets/CodeBubbyAssets/1_41/8.svg" class="exercise-icon"></image>
+            <text class="exercise-name">举重</text>
+          </view>
+          <view class="exercise-meta">
+            <text class="exercise-kcal">200卡路里</text>
+            <image src="../../assets/CodeBubbyAssets/1_41/9.svg" class="time-icon"></image>
+            <text class="exercise-time">20-40分钟</text>
+          </view>
+        </view>
+        <view class="exercise-check">
+          <image src="../../assets/CodeBubbyAssets/1_41/10.svg" class="check-icon"></image>
+          <image src="../../assets/CodeBubbyAssets/1_41/46.png" class="exercise-img"></image>
+        </view>
+      </view>
+      <view class="progress-bar-container">
+        <view class="progress-bar-bg"></view>
+        <view class="progress-bar-fill" style="width: 69%"></view>
+      </view>
+    </view>
+  </view>
+</view>

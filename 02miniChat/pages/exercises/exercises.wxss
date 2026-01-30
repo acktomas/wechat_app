@@ -1,0 +1,381 @@
+/* pages/exercises/exercises.wxss */
+.container {
+  min-height: 100vh;
+  background: #ffffff;
+  padding-bottom: 105rpx;
+}
+
+.status-bar {
+  height: 48rpx;
+}
+
+.page-content {
+  padding: 0 40rpx;
+  padding-bottom: 200rpx;
+}
+
+/* 标题栏 */
+.header {
+  height: 80rpx;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 40rpx;
+}
+
+.menu-icon {
+  width: 40rpx;
+  height: 40rpx;
+}
+
+.header-title {
+  font-size: 24rpx;
+  font-weight: 500;
+  color: #000000;
+}
+
+.placeholder {
+  width: 40rpx;
+  height: 40rpx;
+}
+
+/* 时间筛选器 */
+.time-filter {
+  height: 72rpx;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #F3F3F3;
+  border-radius: 20rpx;
+  margin-top: 40rpx;
+  padding: 0 20rpx;
+}
+
+.filter-item {
+  font-size: 24rpx;
+  color: #000000;
+  font-weight: 500;
+}
+
+.filter-item.active {
+  background: #C3DF10;
+  border-radius: 20rpx;
+  padding: 0 20rpx;
+}
+
+.filter-text {
+  font-size: 24rpx;
+  color: #000000;
+}
+
+/* 环形图表 */
+.progress-chart {
+  height: 460rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 40rpx;
+  position: relative;
+}
+
+.chart-container {
+  position: relative;
+  width: 414rpx;
+  height: 414rpx;
+}
+
+.ring-outer {
+  width: 414rpx;
+  height: 414rpx;
+  border-radius: 50%;
+  border: 40rpx solid #F2F2F2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.ring-outer::before {
+  content: '';
+  position: absolute;
+  top: -40rpx;
+  left: -40rpx;
+  right: -40rpx;
+  bottom: -40rpx;
+  border-radius: 50%;
+  border: 40rpx solid #3DBAD9;
+  border-left-color: transparent;
+  border-top-color: transparent;
+  transform: rotate(135deg);
+}
+
+.ring-middle {
+  width: 294rpx;
+  height: 294rpx;
+  border-radius: 50%;
+  border: 40rpx solid #F2F2F2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.ring-middle::before {
+  content: '';
+  position: absolute;
+  top: -40rpx;
+  left: -40rpx;
+  right: -40rpx;
+  bottom: -40rpx;
+  border-radius: 50%;
+  border: 40rpx solid #C3DF10;
+  border-left-color: transparent;
+  border-bottom-color: transparent;
+  transform: rotate(-45deg);
+}
+
+.ring-inner {
+  width: 174rpx;
+  height: 174rpx;
+  border-radius: 50%;
+  border: 40rpx solid #F2F2F2;
+  position: relative;
+}
+
+.ring-inner::before {
+  content: '';
+  position: absolute;
+  top: -40rpx;
+  left: -40rpx;
+  right: -40rpx;
+  bottom: -40rpx;
+  border-radius: 50%;
+  border: 40rpx solid #EBA823;
+  border-left-color: transparent;
+  border-top-color: transparent;
+  transform: rotate(135deg);
+}
+
+/* 进度线 */
+.progress-line {
+  height: 10rpx;
+  position: relative;
+  margin: 40rpx 0;
+}
+
+.progress-line-bg {
+  width: 100%;
+  height: 10rpx;
+  background: #F2F2F2;
+  border-radius: 5rpx;
+}
+
+.progress-line-fill {
+  position: absolute;
+  height: 10rpx;
+  background: #23A6C2;
+  border-radius: 5rpx;
+}
+
+/* 统计数据 */
+.stats-container {
+  height: 152rpx;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.stat-item {
+  width: 136rpx;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.stat-icon {
+  height: 40rpx;
+  display: flex;
+  align-items: center;
+  margin-bottom: 8rpx;
+}
+
+.stat-img {
+  width: 24rpx;
+  height: 24rpx;
+  margin-right: 8rpx;
+}
+
+.stat-label {
+  font-size: 24rpx;
+  color: #000000;
+  font-weight: 400;
+}
+
+.stat-value {
+  display: flex;
+  align-items: center;
+}
+
+.stat-num {
+  font-size: 24rpx;
+  font-weight: 500;
+  color: #000000;
+}
+
+.stat-target {
+  font-size: 24rpx;
+  color: rgba(0, 0, 0, 0.4);
+  margin-left: 8rpx;
+}
+
+/* 卡路里卡片 */
+.calorie-card {
+  height: 166rpx;
+  background: #23A6C2;
+  border-radius: 40rpx;
+  margin-top: 60rpx;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 40rpx;
+}
+
+.calorie-info {
+  display: flex;
+  align-items: center;
+  flex: 1;
+}
+
+.calorie-icon {
+  width: 48rpx;
+  height: 48rpx;
+}
+
+.calorie-detail {
+  margin-left: 24rpx;
+  display: flex;
+  flex-direction: column;
+}
+
+.calorie-value {
+  font-size: 32rpx;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+.calorie-label {
+  font-size: 24rpx;
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.calorie-img {
+  width: 192rpx;
+  height: 166rpx;
+  margin-left: 20rpx;
+}
+
+.calorie-percent {
+  width: 108rpx;
+  height: 60rpx;
+  background: #ffffff;
+  border-radius: 10rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.percent-icon {
+  width: 24rpx;
+  height: 24rpx;
+  margin-right: 8rpx;
+}
+
+.percent-text {
+  font-size: 24rpx;
+  color: rgba(0, 0, 0, 0.6);
+}
+
+/* 本周对比 */
+.week-compare {
+  height: 176rpx;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 40rpx;
+}
+
+.week-item {
+  width: 315rpx;
+  height: 176rpx;
+  border-radius: 40rpx;
+  padding: 40rpx;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.week-item.this-week {
+  background: #23A6C2;
+}
+
+.week-item.last-week {
+  background: #C3DF10;
+}
+
+.week-label {
+  font-size: 24rpx;
+  margin-bottom: 20rpx;
+}
+
+.this-week .week-label {
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.last-week .week-label {
+  color: rgba(0, 0, 0, 0.6);
+}
+
+.week-value {
+  display: flex;
+  align-items: center;
+  font-size: 40rpx;
+  font-weight: 700;
+}
+
+.this-week .week-value {
+  color: #ffffff;
+}
+
+.last-week .week-value {
+  color: #000000;
+}
+
+.week-icon {
+  width: 32rpx;
+  height: 32rpx;
+}
+
+.this-week .week-icon {
+  margin-right: 16rpx;
+}
+
+.last-week .week-icon {
+  margin-left: 16rpx;
+}
+
+/* 柱状图 */
+.bar-chart {
+  height: 292rpx;
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  margin-top: 60rpx;
+  padding: 0 20rpx;
+}
+
+.bar-item {
+  width: 42rpx;
+  height: 180rpx;
+  background: #C8E3EC;
+  border-radius: 40rpx;
+}

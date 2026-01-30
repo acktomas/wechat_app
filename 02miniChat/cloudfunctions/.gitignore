@@ -1,0 +1,8 @@
+# 云函数依赖
+node_modules/
+
+# 云函数上传缓存
+.*/.wxcloudfiles/
+
+# 临时文件
+*.log
